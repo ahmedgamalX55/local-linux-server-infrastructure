@@ -1,13 +1,18 @@
 # Validation Checklist
 
-Use this checklist to record sanitized acceptance-test summaries.
+Sanitized acceptance-test summary.
 
-- [ ] Infrastructure configuration review
-- [ ] Network connectivity review
-- [ ] Remote administration review
-- [ ] Access management review
-- [ ] Web service validation
-- [ ] Firewall and service management review
-- [ ] Final project review
+- [x] Virtual machine provisioned.
+- [x] Network connectivity and name resolution verified.
+- [x] Remote administration tested.
+- [x] Access management configuration reviewed.
+- [x] Custom web page displayed and HTTP health check passed.
+- [x] Web server configuration syntax validated.
+- [x] Firewall policy and expected connectivity behavior verified.
+- [x] Service status, process ownership and resource utilization inspected.
+- [x] Application and system logs reviewed.
+- [x] Live log monitoring and HTTP status analysis performed.
+- [ ] Controlled incident simulation and recovery.
+- [ ] Final project review.
 
-Do not publish raw credentials, host details or unredacted command outputs.
+Host-specific details and raw diagnostic outputs remain in private lab notes.
