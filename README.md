@@ -51,6 +51,7 @@ flowchart TD
 - [Infrastructure and access management](docs/infrastructure.md)
 - [Validation checklist](docs/validation.md)
 - [Incident review](docs/incidents.md)
+- [Lab Evidence & Engineering Notes](docs/evidence.md)
 
 ## Engineering principles
 
