@@ -2,7 +2,7 @@
 
 A hands-on DevOps portfolio project focused on provisioning, administering and operating a Linux server for an internal web application.
 
-**Status:** In progress — 8 of 10 milestones completed.
+**Status:** Completed — Project 01 (local lab scope).
 
 ## Architecture
 
@@ -14,7 +14,7 @@ flowchart TD
     N --> I["Internet"]
 ```
 
-## Environment
+## Technology stack
 
 - VMware Workstation Pro 17
 - Ubuntu 24.04 LTS
@@ -24,7 +24,7 @@ flowchart TD
 - UFW
 - systemd and journald
 
-## Implementation progress
+## Milestones
 
 | Task | Status |
 |---|---|
@@ -36,16 +36,24 @@ flowchart TD
 | Nginx web hosting | Complete |
 | Firewall configuration | Complete |
 | Service and log management | Complete |
-| Incident simulation and troubleshooting | Pending |
-| Final documentation | Pending |
+| Incident simulation and troubleshooting | Complete (two scenarios) |
+| Final documentation | Complete |
+
+## Results
+
+- Successfully hosted and validated a custom static website.
+- Verified network connectivity, remote administration and access management.
+- Practiced service monitoring, log analysis and resource diagnostics.
+- Diagnosed and resolved two controlled operational incidents: service unavailability and file-access permissions.
 
 ## Documentation
 
 - [Infrastructure and access management](docs/infrastructure.md)
 - [Validation checklist](docs/validation.md)
+- [Incident review](docs/incidents.md)
 
 ## Engineering principles
 
-Least privilege, reproducible configuration, practical validation and documented engineering decisions.
+Least privilege, reproducible configuration, practical validation and evidence-based troubleshooting.
 
 This is a local training environment, not a production deployment. Credentials, private keys and host-specific details are excluded.
